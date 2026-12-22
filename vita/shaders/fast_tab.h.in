@@ -1,0 +1,45 @@
+static const B gxf_v6273fd8256a7[] __attribute__((aligned(64)))={@GXP 1112 05c859fa3d1ed8f0f5a1c44137466615b4acdf09a0f176722fcf0eda573d0505@};
+static const B gxf_v7475f7d28039[] __attribute__((aligned(64)))={@GXP 1048 1a27186910c96342bbd4bef2ab2bd26901f9baa6e18b596c93a2a9f8f1570cd8@};
+static const B gxf_v8f65a785eed9[] __attribute__((aligned(64)))={@GXP 524 00162e5b54acf1bdb5bb4fd91730ad8f4c77abea33e41b2698e0306e60d89e6c@};
+static const B gxf_vcdd7c9da322a[] __attribute__((aligned(64)))={@GXP 764 e8eac12fc0ebe20a4eaf6c0c8274b20668640e40f39d9719c1816810cac62688@};
+static const B gxf_vd2be76bce467[] __attribute__((aligned(64)))={@GXP 624 81d82e7a246872dd46f6b3d5b31e15cf753f2927de46621f73c79b92c7b49e0e@};
+static const B gxf_vd6f20447ac32[] __attribute__((aligned(64)))={@GXP 704 ed1f64b246ed6a9bd5736c82fe4daed95aec22024e4e08a4a8c4de21c7b1443f@};
+static const B gxf_veed0fb759aa9[] __attribute__((aligned(64)))={@GXP 720 f917e12f1a7bf11a26c5378b8c42a7eea10a6214243a988b30b6b9c4ad1972da@};
+static const B gxf_vf2e5e98ef1bb[] __attribute__((aligned(64)))={@GXP 720 1c895976800f02fc8187f79d5877fb64d520a312ed25395f9aae416635570638@};
+static const B gxf_p370a29512453[] __attribute__((aligned(64)))={@GXP 332 62d3bf6dc25e9808fa66e70d9e580c056a0f7feedcaa521bc2f73efc8259d81d@};
+static const B gxf_p380f733353f1[] __attribute__((aligned(64)))={@GXP 332 353a7538dddb81c85f9b988186c470815054076fb3a8fd8c6d08cc3de5243e1d@};
+static const B gxf_p44c655728167[] __attribute__((aligned(64)))={@GXP 464 73be45654ccb3e705611c244e0f74dc54efe6b767bbc1c8de2405d25290a5151@};
+static const B gxf_p47b3567289d2[] __attribute__((aligned(64)))={@GXP 632 6131f9eb55479ecd53933d57bb6b72997c3ac9d4b9e6e07bdf835972ccc03d00@};
+static const B gxf_p81c5df5f7bc5[] __attribute__((aligned(64)))={@GXP 740 5ee56535de79ea28b21bd0eae5886112e5930fdfe4afa922033215a06893ab53@};
+static const B gxf_p849826ceb6c3[] __attribute__((aligned(64)))={@GXP 544 3f60715b3c70436a1f3bbc58bdca1411586985f04797681e1cbaaeacbfdb4926@};
+static const B gxf_p8d1088191ffd[] __attribute__((aligned(64)))={@GXP 608 de3218c93068c2441006e47d8f7a9b1cde1e090032a16d99f833579da74d406f@};
+static const B gxf_p9b8ef703529e[] __attribute__((aligned(64)))={@GXP 472 aed00a5b587e5d31e9b9847b451efeed6a8e99682c94215c833056debf29947f@};
+static const B gxf_pd0ff40fae44f[] __attribute__((aligned(64)))={@GXP 260 d1ec2c6e6cceaa8766c4504ab6cec7c710073ccc7ea0ee942028ab5bd297674a@};
+static const B gxf_v05d02fcae358[] __attribute__((aligned(64)))={@GXP 576 85da486387b449db42ed10ab60e255bd09ab96e01849d2a738507f53ee52776b@};
+static const B gxf_v73227f983821[] __attribute__((aligned(64)))={@GXP 960 a28f597bea237d44edeab3c474d747b5c5a3b919cc6598743c5f453625dcd322@};
+static const B gxf_vad78c0800ce1[] __attribute__((aligned(64)))={@GXP 1204 f1d1243f43f6fe446b7548648f7f802037f0318453b95aad516e6c881436622f@};
+static const B gxf_vcccc37cee264[] __attribute__((aligned(64)))={@GXP 808 bb2fae7d9b9f45d3304e9369245e29fd861995eae349a3f55b5918f784b7f278@};
+static const B gxf_vcdb03f07a5b7[] __attribute__((aligned(64)))={@GXP 548 aa8a15688de104a9655c488cc49f6ac37576892ea455e6969bdb9b1662b5939d@};
+static const struct{const void *old,*fast;} nat_fast[]={
+{gxp_v05d02fcae358,gxf_v05d02fcae358},
+{gxp_v73227f983821,gxf_v73227f983821},
+{gxp_vad78c0800ce1,gxf_vad78c0800ce1},
+{gxp_vcccc37cee264,gxf_vcccc37cee264},
+{gxp_vcdb03f07a5b7,gxf_vcdb03f07a5b7},
+{gxp_pd0ff40fae44f,gxf_pd0ff40fae44f},
+{gxp_v6273fd8256a7,gxf_v6273fd8256a7},
+{gxp_v7475f7d28039,gxf_v7475f7d28039},
+{gxp_v8f65a785eed9,gxf_v8f65a785eed9},
+{gxp_vcdd7c9da322a,gxf_vcdd7c9da322a},
+{gxp_vd2be76bce467,gxf_vd2be76bce467},
+{gxp_vd6f20447ac32,gxf_vd6f20447ac32},
+{gxp_veed0fb759aa9,gxf_veed0fb759aa9},
+{gxp_vf2e5e98ef1bb,gxf_vf2e5e98ef1bb},
+{gxp_p370a29512453,gxf_p370a29512453},
+{gxp_p380f733353f1,gxf_p380f733353f1},
+{gxp_p44c655728167,gxf_p44c655728167},
+{gxp_p47b3567289d2,gxf_p47b3567289d2},
+{gxp_p81c5df5f7bc5,gxf_p81c5df5f7bc5},
+{gxp_p849826ceb6c3,gxf_p849826ceb6c3},
+{gxp_p8d1088191ffd,gxf_p8d1088191ffd},
+{gxp_p9b8ef703529e,gxf_p9b8ef703529e}};

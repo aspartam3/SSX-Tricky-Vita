@@ -1,0 +1,77 @@
+<rml>
+<head>
+    <title>OpenTricky</title>
+    <link type="text/rcss" href="launcher.rcss"/>
+    <link type="text/template" href="tpl_side.rml"/>
+    <link type="text/template" href="tpl_topbar.rml"/>
+    <link type="text/template" href="tpl_hints.rml"/>
+</head>
+<body data-model="ot" class="home">
+    <div class="bg">
+        <img class="grad" src="ot:bg/$track$"/>
+        <div class="carpet" data-if="have_art"><span data-for="c : carpet"><img data-attr-src="'ot:carpet/' + c"/></span></div>
+        <div class="shade"></div>
+        <div class="shade2"></div>
+    </div>
+
+    <div class="stage" id="stage">
+
+        <template src="topbar"/>
+
+        <div class="logo">
+            <div class="word"><span class="open">Open</span><span class="tricky">Tricky</span></div>
+            <div class="sub">OPEN SEASON</div>
+        </div>
+
+        <div class="modes"><span class="on"><span>Offline</span><div class="u"></div></span><span><span>Online<span class="soon">Soon</span></span></span></div>
+        <div class="play" id="play" data-class-off="!have_disc" data-event-click="play"><span>PLAY</span></div>
+        <!-- Without a disc image PLAY takes no focus: left of Settings is then the gear. -->
+        <div class="setb" id="settings-button" data-event-click="go('settings')" data-style-nav-left="have_disc ? '#play' : '#nav-settings'"><div class="in"><img src="ot:icon/gear"/><div class="lb">Settings</div></div></div>
+
+        <!-- With a good disc image: what's new in this version (built into the launcher), or in a newer one. -->
+        <div class="news" data-if="have_disc">
+            <img class="badge" data-if="have_art" src="ot:badge/$track$"/>
+            <div class="in">
+                <div class="k">WHAT'S NEW IN <span class="v">v{{notes_version}}</span></div>
+                <h3>{{notes_title}}</h3>
+                <div data-for="s : notes">
+                    <div class="sec"><span>{{s.name}}</span><div class="rule"></div></div>
+                    <ul><li data-for="i : s.items"><span class="bl"></span>{{i}}</li></ul>
+                </div>
+                <div class="lnk" id="notes-link" data-if="!upd_view" data-event-click="open('releases')">Full release notes<span class="ar">&#x2192;</span></div>
+            </div>
+            <!-- A newer version's notes (the yellow pill was clicked): no installer yet, Update now opens its page. -->
+            <div class="acts" data-if="upd_view">
+                <div class="ubtn" id="upd-now" data-event-click="upd('now')"><span>Update now</span></div>
+                <div class="ulnk" id="upd-later" data-event-click="upd('later')">Later</div>
+                <div class="ulnk" id="upd-skip" data-event-click="upd('skip')">Skip this version</div>
+            </div>
+        </div>
+
+        <!-- Without one: the disc panel. -->
+        <div class="news discp" data-if="!have_disc" data-class-bad="disc_state == 'bad'">
+            <div class="lbar"></div>
+            <div class="k">{{disc_kicker}}</div>
+            <h3>{{disc_head}}</h3>
+            <p>{{disc_text}}</p>
+            <div class="path" data-if="disc_state == 'bad' &amp;&amp; disc_path != ''"><span class="pd">{{disc_dir}}</span><span class="pf">{{disc_file}}</span></div>
+            <div class="drop" id="drop" data-event-click="choose_disc"><b>{{disc_drop1}}</b><span>{{disc_drop2}}</span></div>
+            <ul data-if="disc_state == 'warn'">
+                <li><span class="bl"></span>Xbox disc image (.iso or .xiso), USA release</li>
+                <li><span class="bl"></span>Your saves stay in Documents\My Games\SSX Tricky</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Sidebar and footer hold the window's edges; the stage is centred. -->
+    <template src="side"/>
+
+    <div class="foot">
+        <div class="fin" id="fin">
+            <div class="links"><span class="l rn" data-event-click="open('releases')">Release notes</span><span class="sep"></span><span class="l gh" data-event-click="open('github')">GitHub</span><span class="sep"></span><span class="l kf" id="kofi" data-event-click="open('kofi')">Buy me a coffee</span></div>
+            <template src="hints"/>
+        </div>
+    </div>
+</body>
+</rml>

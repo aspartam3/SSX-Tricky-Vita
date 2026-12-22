@@ -1,0 +1,62 @@
+name: Bug report
+description: Something crashes, looks wrong, sounds wrong or doesn't work on the Vita.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please check [Known issues](https://github.com/aspartam3/SSX-Tricky-Vita#known-issues) first.
+        **Never attach your disc image, game files or a link to them.**
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release name on GitHub.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. Say where in the game (menu, course, mode).
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      placeholder: |
+        1. Single Event → Race → Garibaldi
+        2. Fall at the first jump
+        3. ...
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often?
+      options: [Every time, Often, Sometimes, Once]
+    validations:
+      required: true
+  - type: input
+    id: vita
+    attributes:
+      label: Vita and firmware
+      placeholder: PCH-2000, 3.65 Ensō, SD2Vita
+    validations:
+      required: true
+  - type: textarea
+    id: plugins
+    attributes:
+      label: Plugins and clock speed
+      description: Are CapUnlocker and PSVshell installed, is the CPU at 500 MHz, and which other plugins do you use?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file
+      description: Attach `ux0:data/SSXTricky/boot.log`. Copy it before you start the game again, as each start replaces it.
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots
+      description: Press PS + Start in the game. The pictures are in the Photos app.

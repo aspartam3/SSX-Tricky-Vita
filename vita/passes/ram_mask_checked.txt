@@ -1,0 +1,6 @@
+# Functions seen resolving a non-RAM address in a --ram-mask-check run (menus + Garibaldi race, 2026-12-18).
+001530DF  # null page +4 (C runtime)
+00153107  # null page +4
+001543DE  # null page +0
+00163407  # null page +8
+00163560  # null page +8
